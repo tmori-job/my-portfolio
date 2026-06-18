@@ -78,7 +78,7 @@ export const Projects = () => {
     <section id="projects" className="scroll-mt-24 bg-slate-950 py-20 text-white sm:py-24">
       <div className="section-shell">
         <p className="section-kicker">PROJECTS</p>
-        <h2 className="section-title text-white">実務経験と、これから作るもの。</h2>
+        <h2 className="section-title !text-white">実務経験と、これから作るもの。</h2>
 
         <article className="mt-10 grid gap-8 rounded-[2rem] border border-white/10 bg-white/[0.04] p-4 shadow-2xl shadow-slate-950/30 lg:grid-cols-[1.08fr_0.92fr] lg:p-6">
           <VendingPreview />

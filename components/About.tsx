@@ -21,7 +21,7 @@ export const About = () => {
     <section id="about" className="scroll-mt-24 border-y border-slate-800 bg-slate-900 py-20 text-white sm:py-24">
       <div className="section-shell">
         <p className="section-kicker">ABOUT ME</p>
-        <h2 className="section-title text-white">配信から元気をもらう一人のユーザーとして。</h2>
+        <h2 className="section-title !text-white">配信から元気をもらう一人のユーザーとして。</h2>
 
         <div className="mt-10 grid items-center gap-10 md:grid-cols-[0.8fr_1.2fr]">
           <div className="relative mx-auto aspect-[4/3] w-full max-w-md overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-cyan-300/15 via-fuchsia-400/10 to-slate-950 shadow-2xl shadow-slate-950/40">

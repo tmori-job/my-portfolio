@@ -9,10 +9,10 @@ const skills = [
 
 export const Skills = () => {
   return (
-    <section id="skills" className="scroll-mt-24 bg-white py-20 sm:py-24">
+    <section id="skills" className="scroll-mt-24 bg-white py-20 text-slate-950 sm:py-24">
       <div className="section-shell">
         <p className="section-kicker">SKILLS</p>
-        <h2 className="section-title">実務で扱ってきた技術。</h2>
+        <h2 className="section-title !text-slate-950">実務で扱ってきた技術。</h2>
 
         <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {skills.map((skill, index) => (

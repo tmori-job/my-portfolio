@@ -23,10 +23,10 @@ const strengths = [
 
 export const Strengths = () => {
   return (
-    <section id="strength" className="scroll-mt-24 bg-slate-100 py-20 sm:py-24">
+    <section id="strength" className="scroll-mt-24 bg-slate-100 py-20 text-slate-950 sm:py-24">
       <div className="section-shell">
         <p className="section-kicker">DEVELOPMENT VALUES</p>
-        <h2 className="section-title">開発で大切にしていること。</h2>
+        <h2 className="section-title !text-slate-950">開発で大切にしていること。</h2>
 
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {strengths.map((strength, index) => (

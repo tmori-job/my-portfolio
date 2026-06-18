@@ -11,7 +11,7 @@ export const Contact = () => {
         <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
           <div>
             <p className="section-kicker">CONTACT</p>
-            <h2 className="section-title text-white">お話しできる機会を楽しみにしています。</h2>
+            <h2 className="section-title !text-white">お話しできる機会を楽しみにしています。</h2>
           </div>
           <p className="max-w-sm text-xs leading-6 text-slate-400">
             ゲーム・配信領域のWeb開発、自社サービス開発、フロントエンド開発に関するご相談をお待ちしています。
