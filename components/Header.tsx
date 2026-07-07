@@ -7,10 +7,18 @@ export const Header = () => {
         </a>
 
         <nav className="hidden items-center gap-7 text-xs font-semibold text-slate-200 md:flex">
-          <a className="nav-link" href="#about">About</a>
-          <a className="nav-link" href="#projects">Projects</a>
-          <a className="nav-link" href="#skills">Skills</a>
-          <a className="nav-link" href="#strength">Strength</a>
+          <a className="nav-link" href="#about">
+            About
+          </a>
+          <a className="nav-link" href="#projects">
+            Projects
+          </a>
+          <a className="nav-link" href="#skills">
+            Skills
+          </a>
+          <a className="nav-link" href="#strength">
+            Strength
+          </a>
           <a
             href="#contact"
             className="rounded-full bg-cyan-300 px-5 py-3 text-slate-950 shadow-sm shadow-cyan-300/20 transition hover:-translate-y-0.5 hover:bg-white hover:shadow-lg"

@@ -1,17 +1,32 @@
 const links = [
-  { mark: "GH", title: "GitHub", detail: "tmori-job", href: "https://github.com/tmori-job/" },
-  { mark: "✉", title: "Email", detail: "tatsu.mori0211@gmail.com", href: "mailto:tatsu.mori0211@gmail.com" },
+  {
+    mark: "GH",
+    title: "GitHub",
+    detail: "tmori-job",
+    href: "https://github.com/tmori-job/",
+  },
+  {
+    mark: "✉",
+    title: "Email",
+    detail: "tatsu.mori0211@gmail.com",
+    href: "mailto:tatsu.mori0211@gmail.com",
+  },
   { mark: "SNS", title: "SNS", detail: "Coming soon", href: "#" },
 ];
 
 export const Contact = () => {
   return (
-    <section id="contact" className="scroll-mt-24 bg-slate-950 py-20 text-white">
+    <section
+      id="contact"
+      className="scroll-mt-24 bg-slate-950 py-20 text-white"
+    >
       <div className="section-shell">
         <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
           <div>
             <p className="section-kicker">CONTACT</p>
-            <h2 className="section-title !text-white">お話しできる機会を楽しみにしています。</h2>
+            <h2 className="section-title !text-white">
+              お話しできる機会を楽しみにしています。
+            </h2>
           </div>
           <p className="max-w-sm text-xs leading-6 text-slate-400">
             ゲーム・配信領域のWeb開発、自社サービス開発、フロントエンド開発に関するご相談をお待ちしています。
@@ -31,10 +46,16 @@ export const Contact = () => {
                 {link.mark}
               </span>
               <span className="min-w-0">
-                <strong className="block text-xs text-white">{link.title}</strong>
-                <small className="mt-1 block truncate text-[9px] text-slate-400">{link.detail}</small>
+                <strong className="block text-xs text-white">
+                  {link.title}
+                </strong>
+                <small className="mt-1 block truncate text-[9px] text-slate-400">
+                  {link.detail}
+                </small>
               </span>
-              <span className="ml-auto text-cyan-300 transition group-hover:translate-x-1">→</span>
+              <span className="ml-auto text-cyan-300 transition group-hover:translate-x-1">
+                →
+              </span>
             </a>
           ))}
         </div>

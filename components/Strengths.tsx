@@ -23,10 +23,15 @@ const strengths = [
 
 export const Strengths = () => {
   return (
-    <section id="strength" className="scroll-mt-24 bg-slate-100 py-20 text-slate-950 sm:py-24">
+    <section
+      id="strength"
+      className="scroll-mt-24 bg-slate-100 py-20 text-slate-950 sm:py-24"
+    >
       <div className="section-shell">
         <p className="section-kicker">DEVELOPMENT VALUES</p>
-        <h2 className="section-title !text-slate-950">開発で大切にしていること。</h2>
+        <h2 className="section-title !text-slate-950">
+          開発で大切にしていること。
+        </h2>
 
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {strengths.map((strength, index) => (
@@ -37,9 +42,15 @@ export const Strengths = () => {
               <span className="absolute right-6 top-6 text-[10px] font-bold text-slate-300">
                 0{index + 1}
               </span>
-              <span className="grid h-12 w-12 place-items-center rounded-2xl bg-slate-950 text-sm font-black text-cyan-300">{strength.icon}</span>
-              <h3 className="mt-6 text-base font-bold text-slate-900">{strength.title}</h3>
-              <p className="mt-3 text-xs leading-6 text-slate-500">{strength.text}</p>
+              <span className="grid h-12 w-12 place-items-center rounded-2xl bg-slate-950 text-sm font-black text-cyan-300">
+                {strength.icon}
+              </span>
+              <h3 className="mt-6 text-base font-bold text-slate-900">
+                {strength.title}
+              </h3>
+              <p className="mt-3 text-xs leading-6 text-slate-500">
+                {strength.text}
+              </p>
             </article>
           ))}
         </div>

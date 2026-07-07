@@ -1,6 +1,9 @@
 export const Hero = () => {
   return (
-    <section id="top" className="relative overflow-hidden bg-slate-950 pt-24 text-white">
+    <section
+      id="top"
+      className="relative overflow-hidden bg-slate-950 pt-24 text-white"
+    >
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(34,211,238,0.18),transparent_34%),radial-gradient(circle_at_82%_18%,rgba(168,85,247,0.2),transparent_28%),linear-gradient(180deg,#020617_0%,#0f172a_100%)]" />
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:44px_44px]" />
 
@@ -56,9 +59,14 @@ export const Hero = () => {
               ["10名", "業務アプリ開発"],
               ["AI活用", "設計からレビューまで"],
             ].map(([value, label]) => (
-              <div key={label} className="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+              <div
+                key={label}
+                className="rounded-2xl border border-white/10 bg-white/[0.04] p-4"
+              >
                 <strong className="block text-2xl text-white">{value}</strong>
-                <span className="mt-1 block text-[10px] leading-4 text-slate-400">{label}</span>
+                <span className="mt-1 block text-[10px] leading-4 text-slate-400">
+                  {label}
+                </span>
               </div>
             ))}
           </div>
@@ -69,30 +77,48 @@ export const Hero = () => {
             <div className="rounded-[1.5rem] bg-slate-950 p-4">
               <div className="mb-4 flex items-center justify-between">
                 <div>
-                  <p className="text-[10px] font-bold tracking-[0.2em] text-cyan-300">PERSONAL PROJECT</p>
-                  <h2 className="mt-1 text-xl font-bold">推し配信スケジュール</h2>
+                  <p className="text-[10px] font-bold tracking-[0.2em] text-cyan-300">
+                    PERSONAL PROJECT
+                  </p>
+                  <h2 className="mt-1 text-xl font-bold">
+                    推し配信スケジュール
+                  </h2>
                 </div>
-                <span className="rounded-full bg-red-500/15 px-3 py-1 text-[10px] font-bold text-red-300">LIVE NOW</span>
+                <span className="rounded-full bg-red-500/15 px-3 py-1 text-[10px] font-bold text-red-300">
+                  LIVE NOW
+                </span>
               </div>
               <div className="grid gap-3 sm:grid-cols-[1.2fr_0.8fr]">
                 <div className="overflow-hidden rounded-2xl border border-red-400/20 bg-gradient-to-br from-red-500/20 to-fuchsia-500/10 p-4">
                   <div className="mb-4 aspect-video rounded-xl bg-[radial-gradient(circle_at_30%_30%,#f472b6,transparent_35%),linear-gradient(135deg,#1e293b,#020617)]" />
-                  <p className="text-xs font-bold text-white">【配信中】新作ゲーム初見プレイ</p>
-                  <p className="mt-2 text-[10px] text-slate-400">20:00 - 配信中 / 推しA</p>
+                  <p className="text-xs font-bold text-white">
+                    【配信中】新作ゲーム初見プレイ
+                  </p>
+                  <p className="mt-2 text-[10px] text-slate-400">
+                    20:00 - 配信中 / 推しA
+                  </p>
                 </div>
                 <div className="space-y-3">
                   {["推しA", "推しB", "推しC"].map((name, index) => (
-                    <div key={name} className="rounded-xl border border-white/10 bg-white/[0.04] p-3">
+                    <div
+                      key={name}
+                      className="rounded-xl border border-white/10 bg-white/[0.04] p-3"
+                    >
                       <div className="mb-2 h-14 rounded-lg bg-slate-800" />
                       <p className="text-[10px] font-bold">{name} の予定</p>
-                      <p className="mt-1 text-[9px] text-slate-500">{index + 21}:00 START</p>
+                      <p className="mt-1 text-[9px] text-slate-500">
+                        {index + 21}:00 START
+                      </p>
                     </div>
                   ))}
                 </div>
               </div>
               <div className="mt-4 flex flex-wrap gap-2">
                 {["All", "配信中", "予定", "お気に入り"].map((item) => (
-                  <span key={item} className="rounded-full bg-white/10 px-3 py-1.5 text-[10px] text-slate-200">
+                  <span
+                    key={item}
+                    className="rounded-full bg-white/10 px-3 py-1.5 text-[10px] text-slate-200"
+                  >
                     {item}
                   </span>
                 ))}
